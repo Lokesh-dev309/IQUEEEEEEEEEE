@@ -1,0 +1,6 @@
+{
+  "name": "VettedDesk — Curated Internship & Placement Board",
+  "description": "Blind-listing internship and job placement agency board with student profiles, private PDF resume storage, manual UPI subscription verification, and an admin commission pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
